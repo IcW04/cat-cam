@@ -1,0 +1,7 @@
+# Requiere Python 3.11 o 3.12 (MediaPipe no publica wheels para 3.13+).
+mediapipe==1.2.0
+numpy==2.5.4
+# OpenCV: usamos la variante "contrib" porque mediapipe ya la exige como
+# dependencia. NO agregues también opencv-python: ambos paquetes instalan
+# el mismo módulo cv2 y se pisan entre sí.
+opencv-contrib-python==5.0.0.93

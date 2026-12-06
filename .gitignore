@@ -1,0 +1,7 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Modelos de MediaPipe: se descargan solos la primera vez (detector.ensure_models)
+models/
